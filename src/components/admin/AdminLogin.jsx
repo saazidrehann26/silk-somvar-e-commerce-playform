@@ -63,7 +63,7 @@ export default function AdminLogin() {
         <div className="text-center mb-8">
           <div className="flex items-center justify-center gap-3 mb-3">
             <img
-              src="/logo.jpeg"
+              src={`${import.meta.env.BASE_URL}logo.jpeg`}
               alt="Silk Somvar"
               className="h-11 w-auto object-contain rounded-lg shadow-sm"
             />

@@ -369,7 +369,7 @@ export default function CheckoutModal({
                 title="Click to view QR code in full screen"
               >
                 <div className="w-20 h-20 bg-white p-1 rounded-xl border border-[#DFC8A8] flex items-center justify-center flex-shrink-0 shadow-xs overflow-hidden relative">
-                  <img src="/qr.jpg" alt="QR Code" className="w-full h-full object-contain" />
+                  <img src={`${import.meta.env.BASE_URL}qr.jpg`} alt="QR Code" className="w-full h-full object-contain" />
                   <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
                     <Maximize2 className="w-5 h-5 text-white drop-shadow" />
                   </div>
@@ -467,7 +467,7 @@ export default function CheckoutModal({
           onClick={(e) => e.stopPropagation()}
         >
           <img 
-            src="/qr.jpg" 
+            src={`${import.meta.env.BASE_URL}qr.jpg`} 
             alt="scan this qr code to continue your payment" 
             className="w-full h-auto max-h-[60vh] sm:max-h-[66vh] object-contain rounded-2xl select-none"
           />

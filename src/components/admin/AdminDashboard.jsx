@@ -364,7 +364,7 @@ export default function AdminDashboard() {
             {/* Left: Brand & Admin Indicator */}
             <div className="flex items-center gap-3">
               <img
-                src="/logo.jpeg"
+                src={`${import.meta.env.BASE_URL}logo.jpeg`}
                 alt="Silk Somvar"
                 className="h-10 w-auto object-contain rounded-lg shadow-sm"
               />

@@ -90,7 +90,7 @@ export default function LoginModal({ isOpen, onClose, onLoginSuccess, currentUse
         {/* Brand Logo & Header */}
         <div className="text-center mb-5">
           <img 
-            src="/logo.jpeg" 
+            src={`${import.meta.env.BASE_URL}logo.jpeg`} 
             alt="Silk Somvar" 
             className="h-10 mx-auto object-contain mb-2 rounded-lg"
           />

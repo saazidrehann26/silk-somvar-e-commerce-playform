@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Storefront from './pages/Storefront';
 import AdminLogin from './components/admin/AdminLogin';
 import AdminDashboard from './components/admin/AdminDashboard';
@@ -7,7 +7,7 @@ import ProtectedRoute from './components/admin/ProtectedRoute';
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         {/* 1. Main Storefront Route (No public links/buttons to admin) */}
         <Route path="/" element={<Storefront />} />
@@ -28,6 +28,6 @@ export default function App() {
         {/* Catch-all redirect to Storefront */}
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }

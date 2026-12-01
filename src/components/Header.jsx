@@ -27,7 +27,7 @@ export default function Header({
               className="group flex items-center gap-3 transition-transform duration-300 hover:opacity-95"
             >
               <img 
-                src="/logo.jpeg" 
+                src={`${import.meta.env.BASE_URL}logo.jpeg`} 
                 alt="Silk Somvar Logo" 
                 className="h-10 sm:h-12 w-auto object-contain rounded-lg shadow-sm group-hover:scale-105 transition-transform duration-300"
               />

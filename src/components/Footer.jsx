@@ -15,7 +15,7 @@ export default function Footer({
           <div className="space-y-4 max-w-lg">
             <div className="flex items-center gap-3">
               <img 
-                src="/logo.jpeg" 
+                src={`${import.meta.env.BASE_URL}logo.jpeg`} 
                 alt="Silk Somvar" 
                 className="h-11 w-auto object-contain rounded-lg bg-[#FFFAF3]/90 p-1"
               />

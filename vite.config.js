@@ -46,6 +46,7 @@ function autoStartChatBackendPlugin() {
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/silk-somvar-e-commerce-playform/',
   plugins: [react(), autoStartChatBackendPlugin()],
   server: {
     port: 5173,
